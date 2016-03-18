@@ -6,12 +6,12 @@
 
 1891 Poems, Second Series, edited by Mabel Loomis Todd and Thomas Wentworth Higginson
 * Tag: `#poems2`
-* Poem(s): 
+* Poem(s): 601, 609, 613, 614, 616
 * Color: `#FFFF00`
 
 1896 Poems, Third Series, edited by Mabel Loomis Todd 
 * Tag: `#poems3`
-* Poem(s): 
+* Poem(s): 602
 * Color: `#ACE500`
 
 Further Poems 
