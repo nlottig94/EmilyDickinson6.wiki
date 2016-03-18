@@ -1,0 +1,50 @@
+# Colors and Tags for Poem Variants
+1890 Poems, edited by Mabel Loomis Todd and Thomas Wentworth Higginson 
+* Tag: `#poems1`
+* Poem(s): 
+* Color: `#FF9900`
+
+1891 Poems, Second Series, edited by Mabel Loomis Todd and Thomas Wentworth Higginson
+* Tag: `#poems2`
+* Poem(s): 
+* Color: `#FFFF00`
+
+1896 Poems, Third Series, edited by Mabel Loomis Todd 
+* Tag: `#poems3`
+* Poem(s): 
+* Color: `#ACE500`
+
+Further Poems 
+* Tag: `#fp`
+* Poem(s): 
+* Color: `#00CC00`
+
+Centenary Edition 
+* Tag: `#ce`
+* Poem(s): 
+* Color: `#0099CC`
+
+Final Harvest 
+* Tag: `#fh`
+* Poem(s): 603, 605, 606, 608, 610, 611, 612
+* Color: `#2200CC`
+
+Bolts of Melody 
+* Tag: `#bm`
+* Poem(s): 604
+* Color: `#8800CC`
+
+Letter to Susan Dickinson 
+* Tag: `#lSD`
+* Poem(s): 612, 613
+* Color: `#ec008c`
+
+Dickinson
+* Tag: `#D`
+* Poem(s): 603, 610, 612, 617
+* Color: 
+
+The Complete Poems of Emily Dickinson
+* Tag: `#CP`
+* Poem(s): 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617
+* Color: 
