@@ -1,7 +1,7 @@
 # Colors and Tags for Poem Variants
 1890 Poems, edited by Mabel Loomis Todd and Thomas Wentworth Higginson 
 * Tag: `#poems1`
-* Poem(s): 
+* Poem(s): 603, 608, 610, 612, 615
 * Color: `#FF9900`
 
 1891 Poems, Second Series, edited by Mabel Loomis Todd and Thomas Wentworth Higginson
