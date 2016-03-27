@@ -21,7 +21,7 @@ Further Poems
 
 Centenary Edition 
 * Tag: `#ce`
-* Poem(s): 
+* Poem(s): 601, 602, 603, 605, 606, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617
 * Color: `#0099CC`
 
 Final Harvest 
