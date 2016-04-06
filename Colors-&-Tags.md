@@ -35,6 +35,11 @@ Letter to Susan Dickinson
 * Poem(s): 612, 613
 * Color: `#ec008c`
 
+Letter 
+* Tag: `#LETTER`
+* Poem(s): 611
+* Color: `#008080`
+
 Dickinson
 * Tag: `#D`
 * Poem(s): 603, 610, 612, 617
