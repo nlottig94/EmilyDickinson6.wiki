@@ -43,9 +43,9 @@ Letter
 Dickinson
 * Tag: `#D`
 * Poem(s): 603, 610, 612, 617
-* Color: #006622
+* Color: `#006622`
 
 The Complete Poems of Emily Dickinson
 * Tag: `#CP`
 * Poem(s): 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617
-* Color: #e64d00
+* Color: `#e64d00`
